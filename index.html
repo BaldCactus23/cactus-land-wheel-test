@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><title>Колесо испытаний · Cactus Land</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e94b67">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 50% 34%,#be73ed,#7440cd 58%,#331d6a);color:white;display:grid;place-items:center;font-family:system-ui,sans-serif;text-align:center}
+main{width:min(86vw,440px)}svg{width:125px;filter:drop-shadow(0 10px 12px #86164366)}
+h1{font-size:clamp(28px,9vw,44px);line-height:1;font-weight:1000;margin:12px auto 28px;text-shadow:0 3px #ffc7ca,0 6px 9px #b5435a}
+p{font-weight:700;font-size:17px;line-height:1.55;min-height:3em}section{background:#74234680;border:1px solid #fff9;border-radius:20px;overflow:hidden;height:13px;width:78%;margin:auto}
+i{display:block;width:4%;height:100%;background:linear-gradient(#c0ffff,#34efcd);border-radius:20px;transition:width .22s}
+button{color:#982647;font:800 16px system-ui;background:#fff2eb;border:none;box-shadow:0 4px #a03154;border-radius:30px;padding:13px 22px}
+</style></head>
+<body><main>
+<svg viewBox="0 0 128 128" stroke="#fff9ef" stroke-linejoin="round"><path d="M64 8l17 34 39 5-28 28 6 39-34-18-34 18 6-39-28-28 39-5Z" fill="#ffd563" stroke-width="6"/></svg>
+<h1>Колесо испытаний</h1><section><i></i></section><p role="status">Готовим игру…</p>
+<button hidden>Загрузить ещё раз</button></main>
+<script>(()=>{var l=Uint8Array,d=Uint16Array,mr=Int32Array,ir=new l([0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0,0,0,0]),ar=new l([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,0,0]),xr=new l([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]),or=function(r,t){for(var n=new d(31),a=0;a<31;++a)n[a]=t+=1<<r[a-1];for(var i=new mr(n[30]),a=1;a<30;++a)for(var f=n[a];f<n[a+1];++f)i[f]=f-n[a]<<5|a;return{b:n,r:i}},sr=or(ir,2),fr=sr.b,zr=sr.r;fr[28]=258,zr[258]=28;var hr=or(ar,0),Ar=hr.b,qr=hr.r,Y=new d(32768);for(o=0;o<32768;++o)m=(o&43690)>>1|(o&21845)<<1,m=(m&52428)>>2|(m&13107)<<2,m=(m&61680)>>4|(m&3855)<<4,Y[o]=((m&65280)>>8|(m&255)<<8)>>1;var m,o,F=(function(r,t,n){for(var a=r.length,i=0,f=new d(t);i<a;++i)r[i]&&++f[r[i]-1];var h=new d(t);for(i=1;i<t;++i)h[i]=h[i-1]+f[i-1]<<1;var c;if(n){c=new d(1<<t);var w=15-t;for(i=0;i<a;++i)if(r[i])for(var z=i<<4|r[i],u=t-r[i],e=h[r[i]-1]++<<u,s=e|(1<<u)-1;e<=s;++e)c[Y[e]>>w]=z}else for(c=new d(a),i=0;i<a;++i)r[i]&&(c[i]=Y[h[r[i]-1]++]>>15-r[i]);return c}),I=new l(288);for(o=0;o<144;++o)I[o]=8;var o;for(o=144;o<256;++o)I[o]=9;var o;for(o=256;o<280;++o)I[o]=7;var o;for(o=280;o<288;++o)I[o]=8;var o,ur=new l(32);for(o=0;o<32;++o)ur[o]=5;var o;var Sr=F(I,9,1);var Mr=F(ur,5,1),N=function(r){for(var t=r[0],n=1;n<r.length;++n)r[n]>t&&(t=r[n]);return t},p=function(r,t,n){var a=t/8|0;return(r[a]|r[a+1]<<8)>>(t&7)&n},W=function(r,t){var n=t/8|0;return(r[n]|r[n+1]<<8|r[n+2]<<16)>>(t&7)},dr=function(r){return(r+7)/8|0},Cr=function(r,t,n){return(t==null||t<0)&&(t=0),(n==null||n>r.length)&&(n=r.length),new l(r.subarray(t,n))};var Ur=["unexpected EOF","invalid block type","invalid length/literal","invalid distance","stream finished","no stream handler",,"no callback","invalid UTF-8 data","extra field too long","date not in range 1980-2099","filename too long","stream finishing","invalid zip data"],g=function(r,t,n){var a=new Error(t||Ur[r]);if(a.code=r,Error.captureStackTrace&&Error.captureStackTrace(a,g),!n)throw a;return a},Tr=function(r,t,n,a){var i=r.length,f=a?a.length:0;if(!i||t.f&&!t.l)return n||new l(0);var h=!n,c=h||t.i!=2,w=t.i;h&&(n=new l(i*3));var z=function(tr){var nr=n.length;if(tr>nr){var er=new l(Math.max(nr*2,tr));er.set(n),n=er}},u=t.f||0,e=t.p||0,s=t.b||0,A=t.l,E=t.d,C=t.m,U=t.n,q=i*8;do{if(!A){u=p(r,e,1);var G=p(r,e+1,3);if(e+=3,G)if(G==1)A=Sr,E=Mr,C=9,U=5;else if(G==2){var L=p(r,e,31)+257,j=p(r,e+10,15)+4,J=L+p(r,e+5,31)+1;e+=14;for(var T=new l(J),P=new l(19),v=0;v<j;++v)P[xr[v]]=p(r,e+v*3,7);e+=j*3;for(var Q=N(P),cr=(1<<Q)-1,pr=F(P,Q,1),v=0;v<J;){var V=pr[p(r,e,cr)];e+=V&15;var y=V>>4;if(y<16)T[v++]=y;else{var S=0,Z=0;for(y==16?(Z=3+p(r,e,3),e+=2,S=T[v-1]):y==17?(Z=3+p(r,e,7),e+=3):y==18&&(Z=11+p(r,e,127),e+=7);Z--;)T[v++]=S}}var X=T.subarray(0,L),x=T.subarray(L);C=N(X),U=N(x),A=F(X,C,1),E=F(x,U,1)}else g(1);else{var y=dr(e)+4,O=r[y-4]|r[y-3]<<8,k=y+O;if(k>i){w&&g(0);break}c&&z(s+O),n.set(r.subarray(y,k),s),t.b=s+=O,t.p=e=k*8,t.f=u;continue}if(e>q){w&&g(0);break}}c&&z(s+131072);for(var gr=(1<<C)-1,yr=(1<<U)-1,$=e;;$=e){var S=A[W(r,e)&gr],M=S>>4;if(e+=S&15,e>q){w&&g(0);break}if(S||g(2),M<256)n[s++]=M;else if(M==256){$=e,A=null;break}else{var b=M-254;if(M>264){var v=M-257,D=ir[v];b=p(r,e,(1<<D)-1)+fr[v],e+=D}var R=E[W(r,e)&yr],H=R>>4;R||g(3),e+=R&15;var x=Ar[H];if(H>3){var D=ar[H];x+=W(r,e)&(1<<D)-1,e+=D}if(e>q){w&&g(0);break}c&&z(s+131072);var _=s+b;if(s<x){var rr=f-x,wr=Math.min(x,_);for(rr+s<0&&g(3);s<wr;++s)n[s]=a[rr+s]}for(;s<_;++s)n[s]=n[s-x]}}t.l=A,t.p=$,t.b=s,t.f=u,A&&(u=1,t.m=C,t.d=E,t.n=U)}while(!u);return s!=n.length&&h?Cr(n,0,s):n.subarray(0,s)};var Dr=new l(0);var Fr=function(r){(r[0]!=31||r[1]!=139||r[2]!=8)&&g(6,"invalid gzip data");var t=r[3],n=10;t&4&&(n+=(r[10]|r[11]<<8)+2);for(var a=(t>>3&1)+(t>>4&1);a>0;a-=!r[n++]);return n+(t&2)},Ir=function(r){var t=r.length;return(r[t-4]|r[t-3]<<8|r[t-2]<<16|r[t-1]<<24)>>>0};function lr(r,t){var n=Fr(r);return n+8>r.length&&g(6,"invalid gzip data"),Tr(r.subarray(n,-8),{i:2},t&&t.out||new l(Ir(r)),t&&t.dictionary)}var Er=typeof TextDecoder<"u"&&new TextDecoder,Zr=0;try{Er.decode(Dr,{stream:!0}),Zr=1}catch{}var B=document.querySelector("p"),K=document.querySelector("i"),vr=document.querySelector("button");vr.onclick=()=>location.reload();async function Br(){let r=location.hash.slice(1);if(!/^[A-Za-z0-9_-]{43}$/.test(r)){document.querySelector("section").hidden=!0,B.textContent="\u041E\u0442\u043A\u0440\u043E\u0439 \u043F\u043E\u043B\u043D\u0443\u044E \u0441\u0441\u044B\u043B\u043A\u0443 \u043D\u0430 \u0438\u0433\u0440\u0443 \u0438\u0437 \u0447\u0430\u0442\u0430.";return}let t=Uint8Array.from(atob(r.replace(/-/g,"+").replace(/_/g,"/")+"="),f=>f.charCodeAt(0)),n=await crypto.subtle.importKey("raw",t,"AES-GCM",!1,["decrypt"]),a=new AbortController,i=setTimeout(()=>a.abort(),6e4);try{B.textContent="\u0417\u0430\u0433\u0440\u0443\u0436\u0430\u0435\u043C \u0438\u0433\u0440\u0443\u2026";let f=await fetch("./game-ec6bc846051b.bin",{signal:a.signal,credentials:"omit"});if(!f.ok)throw Error("download");let h=new Uint8Array(602761);if(f.body?.getReader){let z=f.body.getReader(),u=0;for(;;){let{done:e,value:s}=await z.read();if(e)break;h.set(s,u),u+=s.length,K.style.width=Math.round(4+u/602761*88)+"%"}if(u!==602761)throw Error("incomplete")}else h.set(new Uint8Array(await f.arrayBuffer()));K.style.width="96%",B.textContent="\u0417\u0430\u043F\u0443\u0441\u043A\u0430\u0435\u043C \u0438\u0433\u0440\u0443\u2026";let c=await crypto.subtle.decrypt({name:"AES-GCM",iv:h.subarray(0,12)},n,h.subarray(12)),w=new TextDecoder().decode(lr(new Uint8Array(c)));if(!w.startsWith("<!doctype html>"))throw Error("invalid page");K.style.width="100%",document.open(),document.write(w),document.close()}finally{clearTimeout(i)}}Br().catch(r=>{B.textContent=r.name==="OperationError"?"\u041F\u0440\u043E\u0432\u0435\u0440\u044C, \u0447\u0442\u043E \u0441\u0441\u044B\u043B\u043A\u0430 \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u0430 \u0446\u0435\u043B\u0438\u043A\u043E\u043C.":"\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0438\u0433\u0440\u0443. \u041F\u0440\u043E\u0432\u0435\u0440\u044C \u0438\u043D\u0442\u0435\u0440\u043D\u0435\u0442 \u0438 \u043F\u043E\u043F\u0440\u043E\u0431\u0443\u0439 \u0435\u0449\u0451 \u0440\u0430\u0437.",vr.hidden=!1});})();
+</script></body></html>
+
+<!--
+MIT License
+
+Copyright (c) 2023 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
